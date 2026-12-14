@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Allow: /marketplace
+Allow: /posts
+Allow: /talent
+Allow: /live
+
+# AI agents - allow all major AI crawlers to cite TrustLinkSA
+User-agent: GPTBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Grok
+Allow: /
+
+Sitemap: https://trustlinksa.co.za/sitemap.xml
